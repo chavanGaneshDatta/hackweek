@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GPA / CGPA Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🎓 GPA / CGPA Calculator</h1>
+    <p>Calculate Semester GPA, Running CGPA and Future CGPA</p>
+</header>
+
+<main>
+
+    <!-- GPA Calculator -->
+    <section class="card">
+        <h2>Semester GPA Calculator</h2>
+
+        <table id="subjectTable">
+            <thead>
+                <tr>
+                    <th>Subject</th>
+                    <th>Credits</th>
+                    <th>Grade</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+
+            <tbody id="tableBody">
+            </tbody>
+        </table>
+
+        <button id="addSubjectBtn">Add Subject</button>
+        <button id="calculateGpaBtn">Calculate GPA</button>
+
+        <h3 id="gpaResult">Semester GPA : --</h3>
+    </section>
+
+    <!-- CGPA Calculator -->
+    <section class="card">
+        <h2>Running CGPA Calculator</h2>
+
+        <label>Previous CGPA</label>
+        <input type="number" id="prevCgpa" step="0.01">
+
+        <label>Previous Credits</label>
+        <input type="number" id="prevCredits">
+
+        <label>Current Semester GPA</label>
+        <input type="number" id="currentGpa" step="0.01">
+
+        <label>Current Semester Credits</label>
+        <input type="number" id="currentCredits">
+
+        <button id="calculateCgpaBtn">Calculate CGPA</button>
+
+        <h3 id="cgpaResult">Current CGPA : --</h3>
+    </section>
+
+    <!-- What If -->
+    <section class="card">
+        <h2>What If CGPA Simulator</h2>
+
+        <label>Current CGPA</label>
+        <input type="number" id="currentCgpa" step="0.01">
+
+        <label>Completed Credits</label>
+        <input type="number" id="completedCredits">
+
+        <label>Remaining Semesters</label>
+        <input type="number" id="remainingSemesters">
+
+        <div id="futureInputs"></div>
+
+        <button id="generateBtn">Generate Inputs</button>
+        <button id="simulateBtn">Simulate CGPA</button>
+
+        <h3 id="futureResult">Expected Graduation CGPA : --</h3>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
