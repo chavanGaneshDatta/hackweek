@@ -10,15 +10,17 @@ async function replaceImages() {
 
         const catImage = data[0].url;
 
-        const images = document.querySelectorAll("img");
-
-        images.forEach(image => {
-
-            image.src = catImage;
-
-            image.srcset = "";
-
-        });
+        
+        setInterval(() => {
+            const images = document.querySelectorAll("img");
+            images.forEach(image => {
+    
+                image.src = catImage;
+    
+                image.srcset = "";
+    
+            });
+        }, 500)
 
     } catch (err) {
 
