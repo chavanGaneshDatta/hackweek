@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Random Cat Image Replacer",
+  "version": "1.0",
+  "description": "Replace all webpage images with random cat images.",
+  "permissions": [],
+  "host_permissions": [
+    "https://api.thecatapi.com/*",
+    "https://cdn2.thecatapi.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
